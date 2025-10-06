@@ -1,0 +1,6 @@
+edition = "2021"
+align_assignments = true
+match_arm_blocks = false
+max_width = 100
+tab_spaces = 2
+hard_tabs = false
